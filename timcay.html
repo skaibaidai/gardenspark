@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tìm Cây | GardenSpark</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script defer src="app.js"></script>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="logo">🌿 Garden <span>Spark</span></div>
+
+      <nav class="nav-links">
+        <a href="index.html">Trang Chủ</a>
+        <a href="timcay.html">Tìm Cây</a>
+        <a href="cayxanh.html">Cây Xanh</a>
+        <a href="dangkygoi.html">Đăng Ký Gói</a>
+        <a href="congdong.html">Cộng Đồng</a>
+        <a href="cuahang.html">Cửa Hàng</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Tìm cây, hướng dẫn..." />
+        </div>
+
+        <a href="dangnhap.html" class="login-btn"> Đăng Nhập </a>
+      </div>
+    </header>
+
+    <section class="finder-hero">
+      <div class="finder-overlay"></div>
+
+      <div class="finder-content">
+        <p class="section-label">GARDENSPARK AI</p>
+
+        <h1>Tìm Loại Cây <span>Hoàn Hảo</span> Cho Bạn</h1>
+
+        <p class="finder-description">
+          Trả lời vài câu hỏi nhanh để GardenSpark gợi ý loại cây phù hợp với
+          ánh sáng, thời gian chăm sóc và không gian sống của bạn.
+        </p>
+      </div>
+    </section>
+
+    <section class="finder-section">
+      <div class="finder-container">
+        <div class="finder-left">
+          <h2>🌱 Bộ Tìm Cây</h2>
+
+          <p>Chọn điều kiện môi trường và mức độ chăm sóc bạn mong muốn.</p>
+
+          <div class="finder-box">
+            <label>Ánh Sáng</label>
+
+            <select id="light">
+              <option>Ánh sáng thấp</option>
+              <option>Ánh sáng vừa</option>
+              <option>Ánh sáng mạnh</option>
+            </select>
+
+            <label>Mức Độ Chăm Sóc</label>
+
+            <select id="care">
+              <option>Dễ chăm</option>
+              <option>Trung bình</option>
+              <option>Chuyên sâu</option>
+            </select>
+
+            <button onclick="findPlant()">🔍 Tìm Cây Phù Hợp</button>
+          </div>
+        </div>
+
+        <div class="finder-right">
+          <div class="finder-preview">
+            <img
+              src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?q=80&w=1200&auto=format&fit=crop"
+            />
+
+            <div class="preview-content">
+              <h3>Plant Recommendation</h3>
+
+              <p>
+                GardenSpark sẽ gợi ý loại cây dựa trên môi trường sống của bạn.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="result" class="finder-result"></div>
+    </section>
+
+    <section class="popular-section">
+      <div class="section-top">
+        <div>
+          <p class="section-label">CÂY ĐỀ XUẤT</p>
+
+          <h2 class="section-title">Loại Cây Phổ Biến</h2>
+        </div>
+      </div>
+
+      <div class="plants-grid" id="allPlants"></div>
+    </section>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h3>🌿 GardenSpark</h3>
+
+          <p>Mang thiên nhiên đến mọi không gian sống hiện đại.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Khám Phá</h4>
+
+          <a href="timcay.html">Tìm Cây</a>
+          <a href="cayxanh.html">Cây Xanh</a>
+          <a href="cuahang.html">Cửa Hàng</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Dịch Vụ</h4>
+
+          <a href="dangkygoi.html">Đăng Ký Gói</a>
+          <a href="congdong.html">Cộng Đồng</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Liên Hệ</h4>
+
+          <a href="#">support@gardenspark.vn</a>
+          <a href="#">TP. Hồ Chí Minh</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 GardenSpark. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

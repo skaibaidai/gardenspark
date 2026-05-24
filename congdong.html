@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cộng Đồng</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <header class="navbar">
+    <div class="logo">🌿 Garden <span>Spark</span></div>
+
+    <nav class="nav-links">
+      <a href="index.html"> Trang Chủ </a>
+
+      <a href="timcay.html"> Tìm Cây </a>
+
+      <a href="cayxanh.html"> Cây Xanh </a>
+
+      <a href="dangkygoi.html"> Đăng Ký Gói </a>
+
+      <a href="congdong.html" class="active-link"> Cộng Đồng </a>
+
+      <a href="cuahang.html"> Cửa Hàng </a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="text" placeholder="Tìm bài viết, tips chăm cây..." />
+      </div>
+
+      <a href="dangnhap.html" class="login-btn"> Đăng Nhập </a>
+    </div>
+  </header>
+  <body>
+    <section class="community-hero">
+      <div class="community-overlay"></div>
+
+      <div class="community-content">
+        <p class="section-label">GARDENSPARK COMMUNITY</p>
+
+        <h1>Cộng Đồng <span>Yêu Cây</span> Sài Gòn 🌱</h1>
+
+        <p>
+          Chia sẻ góc cây, mẹo chăm sóc, meme cây xanh và kết nối với những
+          người yêu thiên nhiên.
+        </p>
+
+        <div class="community-buttons">
+          <a href="#post-area" class="primary-btn"> Đăng Bài </a>
+
+          <button onclick="randomPlant()" class="secondary-btn">
+            🌿 Gợi Ý Cây Random
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-main">
+      <div class="community-layout">
+        <div class="community-feed">
+          <div class="feed-top">
+            <h2>🔥 Bài Viết Nổi Bật</h2>
+
+            <select>
+              <option>Mới Nhất</option>
+              <option>Trending</option>
+              <option>Nhiều Like</option>
+            </select>
+          </div>
+
+          <div class="community-post">
+            <div class="post-user">
+              <div class="user-avatar">🌿</div>
+
+              <div>
+                <h3>Khôi Việt</h3>
+                <span>2 giờ trước</span>
+              </div>
+            </div>
+
+            <p>Ai cứu em với 😭 cây monstera của em tự nhiên vàng lá.</p>
+
+            <img
+              src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=1200&auto=format&fit=crop"
+            />
+
+            <div class="post-actions">
+              <button>❤️ 128</button>
+              <button>💬 32</button>
+              <button>🌱 Lưu</button>
+            </div>
+          </div>
+
+          <div class="community-post">
+            <div class="post-user">
+              <div class="user-avatar">🪴</div>
+
+              <div>
+                <h3>Khú Minh Nganh</h3>
+                <span>5 giờ trước</span>
+              </div>
+            </div>
+
+            <p>Setup góc chill mới cho ban công 😎</p>
+
+            <img
+              src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop"
+            />
+
+            <div class="post-actions">
+              <button>❤️ 341</button>
+              <button>💬 75</button>
+              <button>🌱 Lưu</button>
+            </div>
+          </div>
+
+          <div id="communityPosts"></div>
+        </div>
+
+        <div class="community-sidebar">
+          <div class="community-widget">
+            <h3>✨ Trend Hôm Nay</h3>
+
+            <div class="trend-tag">#Monstera</div>
+
+            <div class="trend-tag">#PlantTok</div>
+
+            <div class="trend-tag">#BanCongXanh</div>
+
+            <div class="trend-tag">#DeskPlant</div>
+          </div>
+
+          <div class="community-widget" id="post-area">
+            <h3>📝 Đăng Bài</h3>
+
+            <textarea
+              id="communityInput"
+              placeholder="Hôm nay cây của bạn thế nào?"
+            ></textarea>
+
+            <button onclick="createCommunityPost()">Đăng Ngay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

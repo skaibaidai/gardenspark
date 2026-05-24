@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cây Xanh</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <header class="navbar">
+    <div class="logo">🌿 Garden <span>Spark</span></div>
+
+    <nav class="nav-links">
+      <a href="index.html"> Trang Chủ </a>
+
+      <a href="timcay.html"> Tìm Cây </a>
+
+      <a href="cayxanh.html" class="active-link"> Cây Xanh </a>
+
+      <a href="dangkygoi.html"> Đăng Ký Gói </a>
+
+      <a href="congdong.html"> Cộng Đồng </a>
+
+      <a href="cuahang.html"> Cửa Hàng </a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Tìm cây, monstera, snake plant..."
+          onkeyup="searchPlants()"
+        />
+      </div>
+
+      <a href="dangnhap.html" class="login-btn"> Đăng Nhập </a>
+    </div>
+  </header>
+  <body>
+    <div class="simple-page">
+      <h1>Danh Sách Cây</h1>
+      <div class="plants-grid" id="allPlants"></div>
+    </div>
+  </body>
+</html>
